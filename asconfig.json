@@ -1,0 +1,15 @@
+{
+  "targets": {
+    "release": {
+      "optimizeLevel": 3,
+      "shrinkLevel": 1,
+      "converge": false,
+      "noAssert": false
+    }
+  },
+  "options": {
+    "exportRuntime": false,
+    "runtime": "stub",
+    "lib": "node_modules/@btc-vision/btc-runtime/assembly"
+  }
+}

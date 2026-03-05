@@ -1,0 +1,22 @@
+{
+  "name": "kryptex-dapp",
+  "version": "1.0.0",
+  "description": "KRYPTEX — OP_NET Bitcoin L1 Staking Protocol",
+  "scripts": {
+    "install:all": "npm install",
+    "build": "npx asc contracts/assembly/KryptexToken.ts --outFile build/KryptexToken.wasm --optimize && npx asc contracts/assembly/StakingPool.ts --outFile build/StakingPool.wasm --optimize && npx asc contracts/assembly/PoolRegistry.ts --outFile build/PoolRegistry.wasm --optimize",
+    "deploy": "node scripts/deploy.js",
+    "deploy:token": "node scripts/deploy.js --token-only",
+    "deploy:registry": "node scripts/deploy.js --registry-only"
+  },
+  "dependencies": {
+    "@btc-vision/btc-runtime": "latest",
+    "@btc-vision/opnet": "latest",
+    "@btc-vision/transaction": "latest",
+    "assemblyscript": "^0.27.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
